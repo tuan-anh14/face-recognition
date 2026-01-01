@@ -29,18 +29,18 @@ const Registerpage = () => {
         user
       );
       if (response.data.success) {
-        message.success("Registration Successful");
+        message.success("Đăng ký thành công");
         setUser({
           username: "",
           email: "",
           password: "",
         });
       } else {
-        message.error("Registration Failed. Please try again.");
+        message.error("Đăng ký thất bại. Vui lòng thử lại.");
       }
     } catch (error) {
       console.error("Error during registration:", error.message);
-      message.error("Registration Failed. Please try again later.");
+      message.error("Đăng ký thất bại. Vui lòng thử lại sau.");
     }
   };
 
@@ -59,18 +59,18 @@ const Registerpage = () => {
             </div>
             <div className="registration-form">
               <h1 className="main-heading mb-3 text-7xl text-white">
-                Registration form
+                Đăng Ký
               </h1>
               <br />
               <form onSubmit={handleSubmit}>
                 <div>
-                  <label htmlFor="username">Username</label>
+                  <label htmlFor="username">Tên Người Dùng</label>
                   <input
                     type="text"
                     name="username"
                     value={user.username}
                     onChange={handleInput}
-                    placeholder="Username"
+                    placeholder="Nhập tên người dùng"
                     required
                   />
                 </div>
@@ -81,24 +81,24 @@ const Registerpage = () => {
                     name="email"
                     value={user.email}
                     onChange={handleInput}
-                    placeholder="Email"
+                    placeholder="Nhập email"
                     required
                   />
                 </div>
                 <div>
-                  <label htmlFor="password">Password</label>
+                  <label htmlFor="password">Mật Khẩu</label>
                   <input
                     type="password"
                     name="password"
                     value={user.password}
                     onChange={handleInput}
-                    placeholder="Password"
+                    placeholder="Nhập mật khẩu"
                     required
                   />
                 </div>
                 <br />
                 <button type="submit" className="btn btn-submit">
-                  Register Now
+                  Đăng Ký
                 </button>
               </form>
             </div>

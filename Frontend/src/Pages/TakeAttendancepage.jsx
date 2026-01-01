@@ -136,16 +136,16 @@ const TakeAttendancepage = () => {
             image: imageSrc,
           }
         );
-        const name = response.data.name || "No face detected";
-        const rollNumber = response.data.roll_number || "No roll number found";
-        const email = response.data.email || "No email found";
+        const name = response.data.name || "Không phát hiện khuôn mặt";
+        const rollNumber = response.data.roll_number || "Không tìm thấy mã số";
+        const email = response.data.email || "Không tìm thấy email";
         setDetectedName(name);
         setDetectedRollNumber(rollNumber);
         setDetectedEmail(email);
 
         if (
-          name !== "No face detected" &&
-          rollNumber !== "No roll number found"
+          name !== "Không phát hiện khuôn mặt" &&
+          rollNumber !== "Không tìm thấy mã số"
         ) {
           setStudents((prevStudents) => {
             const studentExists = prevStudents.some(
@@ -235,13 +235,13 @@ const TakeAttendancepage = () => {
   return (
     <div className="container mx-auto p-4 flex flex-col items-center">
       <h1 className="text-2xl font-bold text-white mb-24 mt-40">
-        Take Attendance
+        Điểm Danh
       </h1>
       <div className="flex flex-row justify-center items-start space-x-40 min-h-96 mb-80">
         {/* Left column: Student list */}
         <div className="w-1/2 pr-4">
           <div className="students-list">
-            <h2>Attendance Marked for</h2>
+            <h2>Đã Điểm Danh Cho</h2>
             <ul>
               {students.map((student) => (
                 <li key={student.roll_number}>
@@ -272,22 +272,22 @@ const TakeAttendancepage = () => {
               onClick={calltwofunc}
               className="px-4 py-2 mb-4 bg-blue-500 text-white rounded hover:bg-blue-600 transition duration-200"
             >
-              {isWebcamOn ? "Turn Off Webcam" : "Turn On Camera"}
+              {isWebcamOn ? "Tắt Camera" : "Bật Camera"}
             </button>
             <button
               onClick={takenewattendance}
               className="px-4 py-2 mb-4 ml-6 bg-green-500 text-white rounded hover:bg-blue-600 transition duration-200"
             >
-              Take new Attendance
+              Điểm Danh Buổi Mới
             </button>
             {isWebcamOn && (
               <>
                 <div className="text-lg font-semibold">
-                  Detected Name:{" "}
+                  Tên Nhận Diện:{" "}
                   <span className="text-green-500">{detectedName}</span>
                 </div>
                 <div className="text-lg font-semibold">
-                  Detected Roll Number:{" "}
+                  Mã Số Sinh Viên:{" "}
                   <span className="text-green-500">{detectedRollNumber}</span>
                 </div>
               </>

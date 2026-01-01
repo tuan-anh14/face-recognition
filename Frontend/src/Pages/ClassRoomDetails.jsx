@@ -34,11 +34,11 @@ const ClassRoomDetails = () => {
   }, [id]);
 
   if (loading) {
-    return <div className="container">Loading...</div>;
+    return <div className="container">Đang tải...</div>;
   }
 
   if (error) {
-    return <div className="container">Error: {error}</div>;
+    return <div className="container">Lỗi: {error}</div>;
   }
 
   return (
@@ -46,13 +46,13 @@ const ClassRoomDetails = () => {
       <div className="container">
         <div className="details-card text-white flex ">
           <p>
-            <strong>Classname:</strong> {classroom.classname}
+            <strong>Tên Lớp:</strong> {classroom.classname}
           </p>
           <p>
-            <strong>Department:</strong> {classroom.department}
+            <strong>Khoa:</strong> {classroom.department}
           </p>
           <p>
-            <strong>Subject:</strong> {classroom.subject}
+            <strong>Môn Học:</strong> {classroom.subject}
           </p>
         </div>
       </div>

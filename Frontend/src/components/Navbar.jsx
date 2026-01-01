@@ -22,7 +22,7 @@ export const Navbar = () => {
               <ul>
                 <li>
                   <NavLink to="/" activeClassName="active" exact>
-                    Home
+                    Trang Chủ
                   </NavLink>
                 </li>
 
@@ -34,7 +34,7 @@ export const Navbar = () => {
                         activeClassName="active"
                         exact
                       >
-                        Your Classroom
+                        Lớp Học Của Bạn
                       </NavLink>
                     </li>
                     <li>
@@ -43,7 +43,7 @@ export const Navbar = () => {
                         activeClassName="active"
                         exact
                       >
-                        Create Classroom
+                        Tạo Lớp Học
                       </NavLink>
                     </li>
                   </>
@@ -53,19 +53,19 @@ export const Navbar = () => {
                   <>
                     <li>
                       <NavLink to="/login" activeClassName="active" exact>
-                        Login
+                        Đăng Nhập
                       </NavLink>
                     </li>
                     <li>
                       <NavLink to="/register" activeClassName="active" exact>
-                        Register
+                        Đăng Ký
                       </NavLink>
                     </li>
                   </>
                 ) : (
                   <li>
                     <Link to="/" onClick={handleLogout}>
-                      Logout
+                      Đăng Xuất
                     </Link>
                   </li>
                 )}
@@ -81,7 +81,7 @@ export const Navbar = () => {
                   </div>
                 </Link>
               ) : (
-                <Link to="/">Smart Attendance System</Link>
+                <Link to="/">Hệ Thống Điểm Danh Thông Minh</Link>
               )}
             </div>
           </div>

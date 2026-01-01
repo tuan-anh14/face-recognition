@@ -36,18 +36,18 @@ const YourClassroom = () => {
             >
               <div className="card-content">
                 <p>
-                  <strong>Department:</strong> {classroom.department}
+                  <strong>Khoa:</strong> {classroom.department}
                 </p>
                 <p>
-                  <strong>Subject:</strong> {classroom.subject}
+                  <strong>Môn Học:</strong> {classroom.subject}
                 </p>
               </div>
               <div className="card-actions space-x-5">
                 <Link to={`/viewattendancepage/${classroom._id}`}>
-                  <Button type="primary">View Attendance</Button>
+                  <Button type="primary">Xem Điểm Danh</Button>
                 </Link>
                 <Link to={`/yourclassroom/takeattendance/${classroom._id}`}>
-                  <Button type="primary">Take Attendance</Button>
+                  <Button type="primary">Điểm Danh</Button>
                 </Link>
               </div>
             </Card>
